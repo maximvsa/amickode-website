@@ -438,26 +438,20 @@ a {
 }
 
 .email-card {
-  display: grid;
+  display: flex;
+  width: calc((100% - 24px) / 3 + 48px);
+  max-width: 100%;
   min-height: 104px;
-  margin-top: 12px;
+  margin-top: 32px;
   padding: 20px;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 20px;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3px;
   border: 1px solid var(--border);
   background:
-    linear-gradient(90deg, rgba(223, 139, 62, 0.05), transparent 48%),
+    linear-gradient(90deg, rgba(223, 139, 62, 0.09), transparent 60%),
     var(--surface);
-  text-decoration: none;
-}
-
-.email-card-copy {
-  display: flex;
-  min-width: 0;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 24px;
 }
 
 .email-card strong {
@@ -465,27 +459,10 @@ a {
   font-weight: 600;
 }
 
-.email-card small {
-  color: var(--faint);
+.email-card-address {
+  color: var(--muted);
   font-family: "Geist Mono", monospace;
-  font-size: 0.72rem;
-}
-
-.email-card-arrow {
-  color: var(--faint);
-  font-size: 1rem;
-}
-
-.email-card:hover,
-.email-card:focus-visible {
-  border-color: var(--accent);
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.email-card:hover .email-card-arrow,
-.email-card:focus-visible .email-card-arrow {
-  color: var(--accent);
+  font-size: 0.82rem;
 }
 
 .site-footer {
@@ -535,6 +512,10 @@ a {
 
   .social-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .email-card {
+    width: calc((100% - 12px) / 2 + 48px);
   }
 }
 
@@ -609,10 +590,8 @@ a {
     min-height: 310px;
   }
 
-  .email-card-copy {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
+  .email-card {
+    width: 100%;
   }
 
   .site-footer {
