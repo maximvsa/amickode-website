@@ -437,6 +437,57 @@ a {
   color: var(--accent);
 }
 
+.email-card {
+  display: grid;
+  min-height: 104px;
+  margin-top: 12px;
+  padding: 20px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(90deg, rgba(223, 139, 62, 0.05), transparent 48%),
+    var(--surface);
+  text-decoration: none;
+}
+
+.email-card-copy {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.email-card strong {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.email-card small {
+  color: var(--faint);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.72rem;
+}
+
+.email-card-arrow {
+  color: var(--faint);
+  font-size: 1rem;
+}
+
+.email-card:hover,
+.email-card:focus-visible {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.email-card:hover .email-card-arrow,
+.email-card:focus-visible .email-card-arrow {
+  color: var(--accent);
+}
+
 .site-footer {
   display: flex;
   min-height: 104px;
@@ -556,6 +607,12 @@ a {
 
   .project-card {
     min-height: 310px;
+  }
+
+  .email-card-copy {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
   }
 
   .site-footer {
