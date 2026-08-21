@@ -442,7 +442,7 @@ a {
   width: calc((100% - 24px) / 3 + 48px);
   max-width: 100%;
   min-height: 104px;
-  margin-top: 32px;
+  margin: 48px auto 0;
   padding: 20px;
   flex-direction: column;
   align-items: flex-start;
