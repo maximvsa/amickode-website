@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Geist";
-  src: url("/fonts/geist.woff2") format("woff2");
+  src: url("./fonts/geist.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Geist Mono";
-  src: url("/fonts/geist-mono.woff2") format("woff2");
+  src: url("./fonts/geist-mono.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -53,11 +53,11 @@ body::before {
   position: fixed;
   z-index: 0;
   inset: -80px;
-  background: url("/images/amickode-technologies-wide.png") center 16vh /
+  background: url("./images/amickode-technologies-wide.png") center 16vh /
     clamp(2400px, 200vw, 3600px) auto no-repeat;
   content: "";
-  filter: blur(18px);
-  opacity: 0.06;
+  filter: blur(11px);
+  opacity: 0.2;
   pointer-events: none;
 }
 
@@ -101,8 +101,8 @@ a {
 
 .brand-mark {
   display: block;
-  width: 66px;
-  height: 66px;
+  width: 100px;
+  height: 100px;
   flex: 0 0 auto;
 }
 
@@ -193,7 +193,7 @@ a {
   width: 1400px;
   max-width: none;
   opacity: 0.2;
-  filter: blur(5px);
+  filter: blur(2px);
   transform: translateY(-50%) rotate(-1deg);
   user-select: none;
 }
@@ -534,8 +534,8 @@ a {
   }
 
   .brand-mark {
-    width: 48px;
-    height: 48px;
+    width: 50px;
+    height: 50px;
   }
 
   .brand-name {
