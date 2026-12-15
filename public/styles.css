@@ -53,7 +53,7 @@ body::before {
   position: fixed;
   z-index: 0;
   inset: -80px;
-  background: url("./images/amickode-technologies-wide.png") center 16vh /
+  background: url("./media/amickode-technologies-wide.webp") center 16vh /
     clamp(2400px, 200vw, 3600px) auto no-repeat;
   content: "";
   filter: blur(11px);
@@ -96,7 +96,6 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 20px;
-  text-decoration: none;
 }
 
 .brand-mark {
@@ -124,6 +123,10 @@ a {
 }
 
 .site-nav a {
+  display: inline-flex;
+  min-height: 24px;
+  padding-block: 6px;
+  align-items: center;
   color: var(--muted);
   font-family: "Geist Mono", monospace;
   font-size: 0.72rem;
@@ -137,13 +140,18 @@ a {
   color: var(--text);
 }
 
+.site-nav a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
 .hero {
-  padding-block: 38px 96px;
+  padding-block: 38px 48px;
 }
 
 .hero-panel {
   position: relative;
-  min-height: 670px;
+  min-height: 480px;
   overflow: hidden;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -194,7 +202,7 @@ a {
   max-width: none;
   opacity: 0.2;
   filter: blur(2px);
-  transform: translateY(-50%) rotate(-1deg);
+  transform: translateY(-50%);
   user-select: none;
 }
 
@@ -202,9 +210,9 @@ a {
   position: relative;
   z-index: 2;
   display: flex;
-  min-height: 670px;
-  max-width: 750px;
-  padding: 112px 72px;
+  min-height: 480px;
+  max-width: 900px;
+  padding: 48px 72px;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
@@ -221,9 +229,9 @@ a {
 }
 
 .hero h1 {
-  max-width: 720px;
+  max-width: 780px;
   margin: 0;
-  font-size: clamp(3.5rem, 7vw, 6.7rem);
+  font-size: clamp(3.5rem, 7vw, 5.9rem);
   font-weight: 620;
   letter-spacing: -0.065em;
   line-height: 0.94;
@@ -237,33 +245,13 @@ a {
   line-height: 1.75;
 }
 
-.primary-link {
-  display: inline-flex;
-  min-height: 48px;
-  margin-top: 40px;
-  padding: 0 18px;
-  align-items: center;
-  gap: 34px;
-  border: 1px solid var(--border-bright);
-  background: rgba(15, 21, 29, 0.82);
-  font-family: "Geist Mono", monospace;
-  font-size: 0.74rem;
-  font-weight: 650;
-  letter-spacing: 0.1em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-
-.primary-link:hover,
-.primary-link:focus-visible {
-  border-color: var(--accent);
-  background: var(--accent);
-  color: #090b0e;
-}
-
 .content-section {
   padding-block: 96px;
   border-top: 1px solid var(--border);
+}
+
+#projects {
+  padding-top: 56px;
 }
 
 .section-heading {
@@ -291,6 +279,8 @@ a {
   color: var(--muted);
   font-size: 0.98rem;
   line-height: 1.75;
+  justify-self: end;
+  text-align: right;
 }
 
 .project-grid {
@@ -300,36 +290,48 @@ a {
 }
 
 .project-card {
+  --project-icon-size: 72px;
+  --project-footer-gap: 24px;
   display: flex;
-  min-height: 360px;
+  min-height: 440px;
   padding: 28px;
   border: 1px solid var(--border);
-  background:
-    linear-gradient(135deg, rgba(223, 139, 62, 0.045), transparent 44%),
-    var(--surface);
+  background: linear-gradient(
+    135deg,
+    #382e29 0%,
+    #252628 18%,
+    #11161d 100%
+  );
   flex-direction: column;
   justify-content: space-between;
+  gap: 36px;
 }
 
-.project-card:nth-child(2) {
-  background:
-    linear-gradient(135deg, rgba(100, 166, 198, 0.045), transparent 44%),
-    var(--surface);
+.project-card--m54lw {
+  --project-artwork: url("./media/messier-54-lightwalk-background.webp");
+}
+
+.project-card--artwork {
+  background: var(--project-artwork) center / cover no-repeat, var(--surface);
 }
 
 .project-card-top {
   display: flex;
+  min-height: var(--project-icon-size);
   justify-content: space-between;
   align-items: flex-start;
+  gap: 12px;
 }
 
-.project-number {
-  color: var(--faint);
-  font-family: "Geist Mono", monospace;
-  font-size: 0.72rem;
+.project-icon {
+  display: block;
+  width: var(--project-icon-size);
+  height: var(--project-icon-size);
+  flex: 0 0 auto;
 }
 
 .status {
+  margin-left: auto;
   padding: 6px 9px;
   border: 1px solid var(--border);
   color: var(--muted);
@@ -337,6 +339,23 @@ a {
   font-size: 0.6rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+}
+
+.status--alpha {
+  border-color: #365947;
+  color: #82dfa0;
+}
+
+.project-card--artwork .status {
+  background: var(--surface);
+}
+
+.project-card--artwork .project-card-copy {
+  text-shadow: 0 1px 2px #000, 0 0 3px #000, 0 0 6px #000, 0 0 12px #000;
+}
+
+.project-card--artwork .project-type {
+  color: #b0d6ea;
 }
 
 .project-type {
@@ -362,6 +381,53 @@ a {
   color: var(--muted);
   font-size: 0.92rem;
   line-height: 1.7;
+}
+
+.project-card--artwork .project-description {
+  color: var(--text);
+}
+
+.project-card--planned .project-card-copy {
+  padding-bottom: calc(var(--project-footer-gap) + 1.32rem);
+}
+
+.project-card-footer {
+  display: flex;
+  margin-top: var(--project-footer-gap);
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.project-platform {
+  color: var(--muted);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-card--artwork .project-platform {
+  color: var(--text);
+}
+
+.project-download {
+  color: #efad68;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-download:hover,
+.project-download:focus-visible {
+  color: var(--text);
+}
+
+.project-download:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .connect-heading {
@@ -472,7 +538,8 @@ a {
   align-items: center;
   justify-content: space-between;
   border-top: 1px solid var(--border);
-  color: var(--faint);
+  color: #bdc5cf;
+  text-shadow: 0 1px 3px #000;
   font-family: "Geist Mono", monospace;
   font-size: 0.65rem;
   letter-spacing: 0.06em;
@@ -485,16 +552,16 @@ a {
 
 @media (max-width: 850px) {
   .hero {
-    padding-bottom: 72px;
+    padding-bottom: 40px;
   }
 
   .hero-panel,
   .hero-copy {
-    min-height: 600px;
+    min-height: 420px;
   }
 
   .hero-copy {
-    padding: 88px 42px;
+    padding: 56px 42px;
   }
 
   .hero-logo {
@@ -527,6 +594,9 @@ a {
 
   .site-header {
     min-height: 88px;
+    flex-wrap: wrap;
+    column-gap: 8px;
+    row-gap: 4px;
   }
 
   .brand {
@@ -548,19 +618,20 @@ a {
 
   .site-nav {
     gap: 16px;
+    flex-wrap: wrap;
   }
 
   .hero {
-    padding-block: 20px 58px;
+    padding-block: 20px 32px;
   }
 
   .hero-panel,
   .hero-copy {
-    min-height: 570px;
+    min-height: 360px;
   }
 
   .hero-copy {
-    padding: 80px 24px 100px;
+    padding: 48px 24px;
   }
 
   .hero h1 {
@@ -581,13 +652,19 @@ a {
     padding-block: 70px;
   }
 
+  #projects {
+    padding-top: 40px;
+  }
+
   .project-grid,
   .social-grid {
     grid-template-columns: 1fr;
   }
 
   .project-card {
-    min-height: 310px;
+    --project-icon-size: 64px;
+    min-height: 400px;
+    padding: 24px;
   }
 
   .email-card {

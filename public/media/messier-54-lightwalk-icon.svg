@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="194 194 1660 1660" role="img">
+  <title>M54 Crowned Flare - Moderately Wider</title>
+  <desc>Outline-free, vivid four-point stellar emblem with broadened shoulders with faceted rays and a luminous core, filling the square canvas.</desc>
+  <polygon points="1024,194 1215,727 1321,833 1854,1024 1321,1215 1215,1321 1024,1854 833,1321 727,1215 194,1024 727,833 833,727" fill="#853cff" />
+  <g>
+    <polygon points="1024,194 1215,727 833,727" fill="#ffab00" />
+    <polygon points="1854,1024 1321,833 1215,1024 1321,1215" fill="#ff345b" />
+    <polygon points="1024,1854 833,1321 1215,1321" fill="#00bfff" />
+    <polygon points="194,1024 727,833 833,1024 727,1215" fill="#4059ff" />
+    <polygon points="1024,340 1169,773 1024,902 879,773" fill="#ffdf37" />
+    <polygon points="1708,1024 1275,879 1146,1024 1275,1169" fill="#ff7c9f" />
+    <polygon points="1024,1708 879,1275 1024,1146 1169,1275" fill="#67eaff" />
+    <polygon points="340,1024 773,879 902,1024 773,1169" fill="#9a8aff" />
+    <polygon points="1024,470 1211,837 1578,1024 1211,1211 1024,1578 837,1211 470,1024 837,837" fill="#ffe36b" opacity="0.48" />
+    <polygon points="1024,608 1154,894 1440,1024 1154,1154 1024,1440 894,1154 608,1024 894,894" fill="#fff2b2" />
+    <circle cx="1024" cy="1024" r="130" fill="#ffffff" />
+    <polygon points="1024,820 1090,958 1228,1024 1090,1090 1024,1228 958,1090 820,1024 958,958" fill="#fffbe5" opacity="0.9" />
+  </g>
+</svg>

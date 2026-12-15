@@ -7,7 +7,7 @@
     <title>Amickode Technologies</title>
     <meta
       name="description"
-      content="Amickode Technologies creates independent games and interactive projects, including Messier 54 Lightwalk and Westfalen."
+      content="Quality games, crafted with love. Amickode Technologies is an independent game development studio behind Messier 54 Lightwalk, Westfalen, and other creative projects."
     />
     <meta name="theme-color" content="#070a0e" />
 
@@ -15,22 +15,28 @@
     <meta property="og:title" content="Amickode Technologies" />
     <meta
       property="og:description"
-      content="Strange places. Immersive experiences."
+      content="Quality games, crafted with love."
     />
 
     <meta property="og:url" content="https://amickode.com/" />
     <meta
       property="og:image"
-      content="https://amickode.com/images/amickode-technologies-wide.png"
+      content="https://amickode.com/media/amickode-technologies-wide.webp"
     />
+
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="3600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Amickode Technologies logo" />
 
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="canonical" href="https://amickode.com/" />
     <link
       rel="icon"
-      type="image/png"
-      href="./images/amickode-icon.png?v=2"
+      type="image/webp"
+      sizes="256x256"
+      href="./media/amickode-icon.webp"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -38,23 +44,23 @@
   <body>
     <main>
       <header class="site-header">
-        <a class="brand" href="#top" aria-label="Amickode Technologies home">
+        <div class="brand">
           <img
             class="brand-mark"
-            src="./images/amickode-icon.png"
+            src="./media/amickode-icon.webp"
             alt=""
-            width="66"
-            height="66"
+            width="100"
+            height="100"
             aria-hidden="true"
           />
           <span class="brand-name">
             Amickode <span>Technologies</span>
           </span>
-        </a>
+        </div>
 
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="#projects">Projects</a>
-          <a href="#connect">Connect</a>
+          <a href="#connect">Socials</a>
         </nav>
       </header>
 
@@ -62,23 +68,18 @@
         <div class="hero-panel">
           <img
             class="hero-logo"
-            src="./images/amickode-technologies-wide.png"
+            src="./media/amickode-technologies-wide.webp"
             alt=""
             aria-hidden="true"
           />
           <div class="hero-grid" aria-hidden="true"></div>
 
           <div class="hero-copy">
-            <p class="eyebrow">Independent games and interactive projects</p>
-            <h1>Strange places. Immersive experiences.</h1>
+            <p class="eyebrow">Independent game development</p>
+            <h1>Quality games, crafted with love.</h1>
             <p class="hero-description">
-              Built around exploration, intense atmosphere, and worlds that resist easy explanation.
+              Carefully designed games that are fun to play, interesting to explore, and difficult to forget.
             </p>
-
-            <a class="primary-link" href="#projects">
-              Explore our projects
-              <span aria-hidden="true">↓</span>
-            </a>
           </div>
         </div>
       </section>
@@ -86,39 +87,80 @@
       <section class="content-section section-shell" id="projects">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Our work</p>
             <h2>Projects</h2>
           </div>
           <p>
-            Software made to reward curiosity and experimentation.
+            A collection of stuff we made.
           </p>
         </div>
 
         <div class="project-grid">
-          <article class="project-card">
+          <article class="project-card project-card--m54lw project-card--artwork">
             <div class="project-card-top">
-              <span class="project-number">01</span>
-              <span class="status">In active development</span>
+              <img class="project-icon" src="./media/messier-54-lightwalk-icon.svg" alt="" width="72" height="72" />
+              <span class="status status--alpha">Public Alpha</span>
             </div>
-            <div>
-              <p class="project-type">Real-time astronomical visualization</p>
+            <div class="project-card-copy">
+              <p class="project-type">Real-time astronomical sandbox</p>
               <h3>Messier 54 Lightwalk</h3>
               <p class="project-description">
-                Move through the luminous depth of a globular cluster, where millions of stars turn space imagery into a place you can enter.
+                Create and explore procedural stellar environments containing millions of individual stars. Generate scientifically inspired star clusters, miniature galaxies, and entirely fictional astronomical structures through extensive generation and rendering customization.
               </p>
+              <div class="project-card-footer">
+                <span class="project-platform">Windows · Free to play</span>
+                <a class="project-download" href="https://amickode.itch.io/messier-54-lightwalk" target="_blank" rel="noopener noreferrer" aria-label="Download Messier 54 Lightwalk on itch.io (opens in a new tab)">Download on itch.io <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card project-card--planned">
             <div class="project-card-top">
-              <span class="project-number">02</span>
-              <span class="status">Upcoming project</span>
+              <span class="status">Planned</span>
             </div>
-            <div>
+            <div class="project-card-copy">
               <p class="project-type">First-person immersive sim</p>
               <h3>Westfalen</h3>
               <p class="project-description">
                 Play as a disgruntled chud taking revenge on a hostile society in managed decline, controlled by the corrupt central-banking entity known as the First Names Club.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--planned">
+            <div class="project-card-top">
+              <span class="status">Planned</span>
+            </div>
+            <div class="project-card-copy">
+              <p class="project-type">Atmospheric horror</p>
+              <h3>Untitled Project</h3>
+              <p class="project-description">
+                A Squirrel-Stapler type of game set within the world of Westfalen.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--planned">
+            <div class="project-card-top">
+              <span class="status">Planned</span>
+            </div>
+            <div class="project-card-copy">
+              <p class="project-type">Science Fiction Action</p>
+              <h3>Untitled Project</h3>
+              <p class="project-description">
+                A surreal fantasy turned horrid, set in the technological jungles of deep space infrastructure.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--planned">
+            <div class="project-card-top">
+              <span class="status">Planned</span>
+            </div>
+            <div class="project-card-copy">
+              <p class="project-type">Undetermined</p>
+              <h3>Untitled Project</h3>
+              <p class="project-description">
+                Simple, physics-based; something smaller in scope.
               </p>
             </div>
           </article>
@@ -128,11 +170,11 @@
       <section class="content-section section-shell" id="connect">
         <div class="section-heading connect-heading">
           <div>
-            <p class="eyebrow">Find us online</p>
-            <h2>Follow Amickode</h2>
+            <p class="eyebrow">Follow us, now!</p>
+            <h2>Amickode Socials</h2>
           </div>
           <p>
-            Development updates, release announcements, videos, and community discussion.
+            A few other corners of the internet we occupy.
           </p>
         </div>
 
@@ -290,7 +332,7 @@
 
       <footer class="site-footer section-shell">
         <p>© 2026 Amickode Technologies</p>
-        <p>Independent games and interactive projects</p>
+        <p>Independent game development</p>
       </footer>
     </main>
   </body>
